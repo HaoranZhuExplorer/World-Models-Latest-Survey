@@ -19,6 +19,10 @@ Besides the wonderful papers we list below, we are very happy to announce that o
 ## Papers
 
 
+### 2026
+#### ECCV 2026
+* DriveVA: Video Action Models are Zero-Shot Drivers __`ECCV 2026`__; __`End-to-End AD`__; __`Generative AI`__; [Paper](https://link.springer.com/chapter/10.1007/978-3-032-37718-0_19), [Code](https://github.com/xiaomi-mlab/DriveVA)
+
 ### 2025
 #### NeurIPS 2025
 * DINO-Foresight: Looking into the Future with DINO __`NeurIPS 2025`__; __`VFM`__; [Paper](https://arxiv.org/abs/2412.11673), [Code](https://github.com/Sta8is/DINO-Foresight)
